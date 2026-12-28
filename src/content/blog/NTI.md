@@ -3,7 +3,7 @@ title: "NTI"
 description: "Fall semester at the Eugene O'Neill Theatre Center."
 pubDate: "December 01 2024"
 heroImage: "/NTI1.jpg"
-tags: ["Photography"]
+tags: ["Photography", "Production"]
 ---
 
 
