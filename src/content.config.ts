@@ -1,12 +1,6 @@
 import { glob } from "astro/loaders";
 import { defineCollection, z } from "astro:content";
-
-export const PROJECT_TAGS = [
-	"Lighting",
-	"Technical Direction",
-	"Scenic",
-	"Photography",
-] as const;
+import { PROJECT_TAGS } from "./consts";
 
 const blog = defineCollection({
 	// Load Markdown and MDX files in the `src/content/blog/` directory.
