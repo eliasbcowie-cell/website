@@ -10,4 +10,5 @@ export const PROJECT_TAGS = [
 	"Technical Direction",
 	"Scenic",
 	"Photography",
+	"Production",
 ] as const;

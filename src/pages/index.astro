@@ -57,6 +57,7 @@ const posts = (await getCollection('blog')).sort(
 			.filter-chip[data-tag="Technical Direction"] { background: rgba(58, 148, 170, 0.22);  border-color: rgba(58, 148, 170, 0.5); }
 			.filter-chip[data-tag="Scenic"]              { background: rgba(94, 158, 76, 0.22);   border-color: rgba(94, 158, 76, 0.5); }
 			.filter-chip[data-tag="Photography"]         { background: rgba(154, 102, 196, 0.22); border-color: rgba(154, 102, 196, 0.5); }
+			.filter-chip[data-tag="Production"]          { background: rgba(181, 73, 91, 0.22);   border-color: rgba(181, 73, 91, 0.5); }
 
 			.filter-chip:hover {
 				filter: brightness(1.25);
@@ -71,6 +72,7 @@ const posts = (await getCollection('blog')).sort(
 			.filter-chip[data-tag="Technical Direction"].active { background: #3a94aa; border-color: #3a94aa; }
 			.filter-chip[data-tag="Scenic"].active              { background: #5e9e4c; border-color: #5e9e4c; }
 			.filter-chip[data-tag="Photography"].active         { background: #9a66c4; border-color: #9a66c4; }
+			.filter-chip[data-tag="Production"].active           { background: #b5495b; border-color: #b5495b; }
 			/* Justified gallery:
 			   - Flex rows that fill the full width (no right-edge gaps).
 			   - Each image is sized by its own aspect ratio, so within a row
@@ -162,6 +164,7 @@ const posts = (await getCollection('blog')).sort(
 			.tags li[data-tag="Technical Direction"] { background: rgba(58, 148, 170, 0.28);  border-color: rgba(58, 148, 170, 0.55); }
 			.tags li[data-tag="Scenic"]              { background: rgba(94, 158, 76, 0.28);   border-color: rgba(94, 158, 76, 0.55); }
 			.tags li[data-tag="Photography"]         { background: rgba(154, 102, 196, 0.28); border-color: rgba(154, 102, 196, 0.55); }
+			.tags li[data-tag="Production"]          { background: rgba(181, 73, 91, 0.28);   border-color: rgba(181, 73, 91, 0.55); }
 			ul.grid li .card-body:hover h4,
 			ul.grid li .card-body:hover .date,
 			ul.grid li .card-body:hover .desc {

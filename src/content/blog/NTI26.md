@@ -3,6 +3,7 @@ title: "NTI Fellowship"
 description: "Fellow, National Theater Institute · Fall 2026"
 pubDate: "Dec 05 2026"
 heroImage: "/nti26/nti_15.jpg"
+tags: ["Production"]
 ---
 
 In the fall of 2026 I came back to the Eugene O'Neill Theater Center as a fellow for the National Theater Institute, the conservatory I'd trained at as a student. NTI runs one of the most respected theater training semesters in the country, and the fellowship put me on the staff side of it.
